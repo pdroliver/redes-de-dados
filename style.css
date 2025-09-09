@@ -1,0 +1,61 @@
+h1{
+text-align: center;
+}
+
+h2{
+    text-align: center;
+}
+.imagens{
+    text-align: center;
+}
+/* Estilo geral da página */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    background-color: #121c2a;  /* azul escuro moderno */
+    color: #e0e6f0;             /* texto claro */
+    margin: 20px;
+    line-height: 1.6;
+}
+
+/* Título principal */
+h1 {
+    color: #4fc3f7; /* azul claro vibrante */
+    font-weight: 700;
+    text-align: center;
+    margin-bottom: 30px;
+    text-shadow: 1px 1px 3px #0d47a1;
+}
+
+/* Títulos secundários */
+h2 {
+    color: #81d4fa;
+    margin-top: 30px;
+    border-bottom: 2px solid #0288d1;
+    padding-bottom: 8px;
+}
+
+/* Parágrafos */
+p {
+    font-size: 1.1rem;
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+}
+
+/* Listas */
+ul {
+    max-width: 800px;
+    margin: 0 auto 20px auto;
+    padding-left: 20px;
+}
+
+ul li {
+    margin-bottom: 8px;
+}
+
+/* Box de destaque para conceitos importantes */
+.box-destaque {
+    background-color: #0288d1;
+    color: #fff;
+    padding: 15px 25px;
+    border-radius: 8px;
+    max-width:}
